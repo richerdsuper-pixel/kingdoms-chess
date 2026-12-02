@@ -1,0 +1,65 @@
+АРМИЯ: Бактериофаги (Bacteriophages) — царство «Вирусы»
+
+1. Новый чат в Gemini, включите инструмент «Создать изображение».
+2. Скопируйте блок «ВСЕ СРАЗУ» целиком и отправьте.
+3. Если Gemini нарисовал не все фигуры — отправьте недостающие промпты по одному (они ниже).
+4. Пришлите картинки Claude в чат в порядке: король, ферзь, ладья, слон, конь, пешка, и напишите название армии.
+
+===== ВСЕ СРАЗУ (скопируйте от этой строки и до «конец») =====
+Create 6 separate images, one image per chess piece listed below, in this exact order. All images share the same rules: photorealistic 3D render, same style and lighting, strict side profile facing LEFT, the whole subject visible with margin, a perfectly flat solid background in the color stated (no gradient), no ground, no pedestal, no shadow, no text inside the image. Write the file name above each image.
+
+1. ol_t4.png: A scientifically accurate Phage T4 virus particle (bacteriophages), shown as a large detailed museum model standing upright, in natural-looking false colors, with a small golden royal crown with a red gem resting on top. Background: flat green #00FF00.
+2. ol_t7.png: A scientifically accurate Phage T7 virus particle (bacteriophages), shown as a large detailed museum model standing upright, in natural-looking false colors, with a delicate small golden tiara resting on top. Background: flat green #00FF00.
+3. ol_lambda.png: A scientifically accurate Phage lambda virus particle (bacteriophages), shown as a large detailed museum model standing upright, in natural-looking false colors. Background: flat green #00FF00.
+4. ol_phix.png: A scientifically accurate Phage ΦX174 virus particle (bacteriophages), shown as a large detailed museum model standing upright, in natural-looking false colors. Background: flat green #00FF00.
+5. ol_phi29.png: A scientifically accurate Phage Φ29 virus particle (bacteriophages), shown as a large detailed museum model standing upright, in natural-looking false colors. Background: flat green #00FF00.
+6. ol_ms2.png: A scientifically accurate Phage MS2 virus particle (bacteriophages), shown as a large detailed museum model standing upright, in natural-looking false colors. Background: flat green #00FF00.
+===== конец =====
+
+----- Король · Фаг T4 (Phage T4) → файл ol_t4.png -----
+Photorealistic 3D render of a chess game piece. A scientifically accurate Phage T4 virus particle (bacteriophages), shown as a large detailed museum model standing upright, in natural-looking false colors, with a small golden royal crown with a red gem resting on top.
+Full body, strict side profile view facing LEFT, the whole subject visible with empty margin around it, centered, filling about 80% of the image height.
+Soft studio lighting from the upper left, a gentle rim light, realistic protein capsid and surface detail, rich natural colors, sharp focus.
+No ground, no pedestal, no cast shadow, no text, no logo, no frame, nothing else in the picture.
+The background is one perfectly flat solid color, pure chroma-key green #00FF00, filling the entire image, with no gradient and no vignette. Do not use that color anywhere on the subject.
+Square 1:1 image.
+
+----- Ферзь · Фаг T7 (Phage T7) → файл ol_t7.png -----
+Photorealistic 3D render of a chess game piece. A scientifically accurate Phage T7 virus particle (bacteriophages), shown as a large detailed museum model standing upright, in natural-looking false colors, with a delicate small golden tiara resting on top.
+Full body, strict side profile view facing LEFT, the whole subject visible with empty margin around it, centered, filling about 80% of the image height.
+Soft studio lighting from the upper left, a gentle rim light, realistic protein capsid and surface detail, rich natural colors, sharp focus.
+No ground, no pedestal, no cast shadow, no text, no logo, no frame, nothing else in the picture.
+The background is one perfectly flat solid color, pure chroma-key green #00FF00, filling the entire image, with no gradient and no vignette. Do not use that color anywhere on the subject.
+Square 1:1 image.
+
+----- Ладья · Фаг лямбда (Phage lambda) → файл ol_lambda.png -----
+Photorealistic 3D render of a chess game piece. A scientifically accurate Phage lambda virus particle (bacteriophages), shown as a large detailed museum model standing upright, in natural-looking false colors.
+Full body, strict side profile view facing LEFT, the whole subject visible with empty margin around it, centered, filling about 80% of the image height.
+Soft studio lighting from the upper left, a gentle rim light, realistic protein capsid and surface detail, rich natural colors, sharp focus.
+No ground, no pedestal, no cast shadow, no text, no logo, no frame, nothing else in the picture.
+The background is one perfectly flat solid color, pure chroma-key green #00FF00, filling the entire image, with no gradient and no vignette. Do not use that color anywhere on the subject.
+Square 1:1 image.
+
+----- Слон · Фаг ΦX174 (Phage ΦX174) → файл ol_phix.png -----
+Photorealistic 3D render of a chess game piece. A scientifically accurate Phage ΦX174 virus particle (bacteriophages), shown as a large detailed museum model standing upright, in natural-looking false colors.
+Full body, strict side profile view facing LEFT, the whole subject visible with empty margin around it, centered, filling about 80% of the image height.
+Soft studio lighting from the upper left, a gentle rim light, realistic protein capsid and surface detail, rich natural colors, sharp focus.
+No ground, no pedestal, no cast shadow, no text, no logo, no frame, nothing else in the picture.
+The background is one perfectly flat solid color, pure chroma-key green #00FF00, filling the entire image, with no gradient and no vignette. Do not use that color anywhere on the subject.
+Square 1:1 image.
+
+----- Конь · Фаг Φ29 (Phage Φ29) → файл ol_phi29.png -----
+Photorealistic 3D render of a chess game piece. A scientifically accurate Phage Φ29 virus particle (bacteriophages), shown as a large detailed museum model standing upright, in natural-looking false colors.
+Full body, strict side profile view facing LEFT, the whole subject visible with empty margin around it, centered, filling about 80% of the image height.
+Soft studio lighting from the upper left, a gentle rim light, realistic protein capsid and surface detail, rich natural colors, sharp focus.
+No ground, no pedestal, no cast shadow, no text, no logo, no frame, nothing else in the picture.
+The background is one perfectly flat solid color, pure chroma-key green #00FF00, filling the entire image, with no gradient and no vignette. Do not use that color anywhere on the subject.
+Square 1:1 image.
+
+----- Пешка · Фаг MS2 (Phage MS2) → файл ol_ms2.png -----
+Photorealistic 3D render of a chess game piece. A scientifically accurate Phage MS2 virus particle (bacteriophages), shown as a large detailed museum model standing upright, in natural-looking false colors.
+Full body, strict side profile view facing LEFT, the whole subject visible with empty margin around it, centered, filling about 80% of the image height.
+Soft studio lighting from the upper left, a gentle rim light, realistic protein capsid and surface detail, rich natural colors, sharp focus.
+No ground, no pedestal, no cast shadow, no text, no logo, no frame, nothing else in the picture.
+The background is one perfectly flat solid color, pure chroma-key green #00FF00, filling the entire image, with no gradient and no vignette. Do not use that color anywhere on the subject.
+Square 1:1 image.

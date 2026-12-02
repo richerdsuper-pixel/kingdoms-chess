@@ -1,0 +1,56 @@
+АРМИЯ: Китообразные (Whales) — царство «Животные»
+
+1. Новый чат в Gemini, включите инструмент «Создать изображение».
+2. Скопируйте блок «ВСЕ СРАЗУ» целиком и отправьте.
+3. Если Gemini нарисовал не все фигуры — отправьте недостающие промпты по одному (они ниже).
+4. Пришлите картинки Claude в чат в порядке: король, ферзь, ладья, слон, конь, пешка, и напишите название армии.
+
+===== ВСЕ СРАЗУ (скопируйте от этой строки и до «конец») =====
+Create 5 separate images, one image per chess piece listed below, in this exact order. All images share the same rules: photorealistic 3D render, same style and lighting, strict side profile facing LEFT, the whole subject visible with margin, a perfectly flat solid background in the color stated (no gradient), no ground, no pedestal, no shadow, no text inside the image. Write the file name above each image.
+
+1. an_bluewhale.png: A realistic blue whale (a real animal, adult proportions, natural anatomy), wearing a small golden royal crown with a red gem on its head. Background: flat green #00FF00.
+2. an_orca.png: A realistic orca (a real animal, adult proportions, natural anatomy), wearing a delicate golden tiara on its head. Background: flat green #00FF00.
+3. an_sperm.png: A realistic sperm whale (a real animal, adult proportions, natural anatomy). Background: flat green #00FF00.
+4. an_narwhal.png: A realistic narwhal (a real animal, adult proportions, natural anatomy). Background: flat green #00FF00.
+5. an_beluga.png: A realistic beluga (a real animal, adult proportions, natural anatomy). Background: flat green #00FF00.
+===== конец =====
+
+----- Король · Синий кит (Blue whale) → файл an_bluewhale.png -----
+Photorealistic 3D render of a chess game piece. A realistic blue whale (a real animal, adult proportions, natural anatomy), wearing a small golden royal crown with a red gem on its head.
+Full body, strict side profile view facing LEFT, the whole subject visible with empty margin around it, centered, filling about 80% of the image height.
+Soft studio lighting from the upper left, a gentle rim light, realistic fur, skin, scales and feathers detail, rich natural colors, sharp focus.
+No ground, no pedestal, no cast shadow, no text, no logo, no frame, nothing else in the picture.
+The background is one perfectly flat solid color, pure chroma-key green #00FF00, filling the entire image, with no gradient and no vignette. Do not use that color anywhere on the subject.
+Square 1:1 image.
+
+----- Ферзь · Косатка (Orca) → файл an_orca.png -----
+Photorealistic 3D render of a chess game piece. A realistic orca (a real animal, adult proportions, natural anatomy), wearing a delicate golden tiara on its head.
+Full body, strict side profile view facing LEFT, the whole subject visible with empty margin around it, centered, filling about 80% of the image height.
+Soft studio lighting from the upper left, a gentle rim light, realistic fur, skin, scales and feathers detail, rich natural colors, sharp focus.
+No ground, no pedestal, no cast shadow, no text, no logo, no frame, nothing else in the picture.
+The background is one perfectly flat solid color, pure chroma-key green #00FF00, filling the entire image, with no gradient and no vignette. Do not use that color anywhere on the subject.
+Square 1:1 image.
+
+----- Ладья · Кашалот (Sperm whale) → файл an_sperm.png -----
+Photorealistic 3D render of a chess game piece. A realistic sperm whale (a real animal, adult proportions, natural anatomy).
+Full body, strict side profile view facing LEFT, the whole subject visible with empty margin around it, centered, filling about 80% of the image height.
+Soft studio lighting from the upper left, a gentle rim light, realistic fur, skin, scales and feathers detail, rich natural colors, sharp focus.
+No ground, no pedestal, no cast shadow, no text, no logo, no frame, nothing else in the picture.
+The background is one perfectly flat solid color, pure chroma-key green #00FF00, filling the entire image, with no gradient and no vignette. Do not use that color anywhere on the subject.
+Square 1:1 image.
+
+----- Слон · Нарвал (Narwhal) → файл an_narwhal.png -----
+Photorealistic 3D render of a chess game piece. A realistic narwhal (a real animal, adult proportions, natural anatomy).
+Full body, strict side profile view facing LEFT, the whole subject visible with empty margin around it, centered, filling about 80% of the image height.
+Soft studio lighting from the upper left, a gentle rim light, realistic fur, skin, scales and feathers detail, rich natural colors, sharp focus.
+No ground, no pedestal, no cast shadow, no text, no logo, no frame, nothing else in the picture.
+The background is one perfectly flat solid color, pure chroma-key green #00FF00, filling the entire image, with no gradient and no vignette. Do not use that color anywhere on the subject.
+Square 1:1 image.
+
+----- Пешка · Белуха (Beluga) → файл an_beluga.png -----
+Photorealistic 3D render of a chess game piece. A realistic beluga (a real animal, adult proportions, natural anatomy).
+Full body, strict side profile view facing LEFT, the whole subject visible with empty margin around it, centered, filling about 80% of the image height.
+Soft studio lighting from the upper left, a gentle rim light, realistic fur, skin, scales and feathers detail, rich natural colors, sharp focus.
+No ground, no pedestal, no cast shadow, no text, no logo, no frame, nothing else in the picture.
+The background is one perfectly flat solid color, pure chroma-key green #00FF00, filling the entire image, with no gradient and no vignette. Do not use that color anywhere on the subject.
+Square 1:1 image.

@@ -1,0 +1,65 @@
+АРМИЯ: Суккуленты (Succulents) — царство «Растения»
+
+1. Новый чат в Gemini, включите инструмент «Создать изображение».
+2. Скопируйте блок «ВСЕ СРАЗУ» целиком и отправьте.
+3. Если Gemini нарисовал не все фигуры — отправьте недостающие промпты по одному (они ниже).
+4. Пришлите картинки Claude в чат в порядке: король, ферзь, ладья, слон, конь, пешка, и напишите название армии.
+
+===== ВСЕ СРАЗУ (скопируйте от этой строки и до «конец») =====
+Create 6 separate images, one image per chess piece listed below, in this exact order. All images share the same rules: photorealistic 3D render, same style and lighting, strict side profile facing LEFT, the whole subject visible with margin, a perfectly flat solid background in the color stated (no gradient), no ground, no pedestal, no shadow, no text inside the image. Write the file name above each image.
+
+1. nt_agave.png: A realistic agave plant, the whole plant growing upright from a small round clump of soil, with a small golden royal crown with a red gem resting on top. Background: flat magenta #FF00FF.
+2. nt_aloe.png: A realistic aloe plant, the whole plant growing upright from a small round clump of soil, with a delicate small golden tiara resting on top. Background: flat magenta #FF00FF.
+3. nt_opuntia.png: A realistic prickly pear plant, the whole plant growing upright from a small round clump of soil. Background: flat magenta #FF00FF.
+4. nt_echeveria.png: A realistic echeveria plant, the whole plant growing upright from a small round clump of soil. Background: flat magenta #FF00FF.
+5. nt_lithops.png: A realistic lithops plant, the whole plant growing upright from a small round clump of soil. Background: flat magenta #FF00FF.
+6. nt_crassula.png: A realistic jade plant plant, the whole plant growing upright from a small round clump of soil. Background: flat magenta #FF00FF.
+===== конец =====
+
+----- Король · Агава (Agave) → файл nt_agave.png -----
+Photorealistic 3D render of a chess game piece. A realistic agave plant, the whole plant growing upright from a small round clump of soil, with a small golden royal crown with a red gem resting on top.
+Full body, strict side profile view facing LEFT, the whole subject visible with empty margin around it, centered, filling about 80% of the image height.
+Soft studio lighting from the upper left, a gentle rim light, realistic leaf, petal, stem and bark detail, rich natural colors, sharp focus.
+No ground, no pedestal, no cast shadow, no text, no logo, no frame, nothing else in the picture.
+The background is one perfectly flat solid color, pure magenta #FF00FF, filling the entire image, with no gradient and no vignette. Do not use that color anywhere on the subject.
+Square 1:1 image.
+
+----- Ферзь · Алоэ (Aloe) → файл nt_aloe.png -----
+Photorealistic 3D render of a chess game piece. A realistic aloe plant, the whole plant growing upright from a small round clump of soil, with a delicate small golden tiara resting on top.
+Full body, strict side profile view facing LEFT, the whole subject visible with empty margin around it, centered, filling about 80% of the image height.
+Soft studio lighting from the upper left, a gentle rim light, realistic leaf, petal, stem and bark detail, rich natural colors, sharp focus.
+No ground, no pedestal, no cast shadow, no text, no logo, no frame, nothing else in the picture.
+The background is one perfectly flat solid color, pure magenta #FF00FF, filling the entire image, with no gradient and no vignette. Do not use that color anywhere on the subject.
+Square 1:1 image.
+
+----- Ладья · Опунция (Prickly pear) → файл nt_opuntia.png -----
+Photorealistic 3D render of a chess game piece. A realistic prickly pear plant, the whole plant growing upright from a small round clump of soil.
+Full body, strict side profile view facing LEFT, the whole subject visible with empty margin around it, centered, filling about 80% of the image height.
+Soft studio lighting from the upper left, a gentle rim light, realistic leaf, petal, stem and bark detail, rich natural colors, sharp focus.
+No ground, no pedestal, no cast shadow, no text, no logo, no frame, nothing else in the picture.
+The background is one perfectly flat solid color, pure magenta #FF00FF, filling the entire image, with no gradient and no vignette. Do not use that color anywhere on the subject.
+Square 1:1 image.
+
+----- Слон · Эхеверия (Echeveria) → файл nt_echeveria.png -----
+Photorealistic 3D render of a chess game piece. A realistic echeveria plant, the whole plant growing upright from a small round clump of soil.
+Full body, strict side profile view facing LEFT, the whole subject visible with empty margin around it, centered, filling about 80% of the image height.
+Soft studio lighting from the upper left, a gentle rim light, realistic leaf, petal, stem and bark detail, rich natural colors, sharp focus.
+No ground, no pedestal, no cast shadow, no text, no logo, no frame, nothing else in the picture.
+The background is one perfectly flat solid color, pure magenta #FF00FF, filling the entire image, with no gradient and no vignette. Do not use that color anywhere on the subject.
+Square 1:1 image.
+
+----- Конь · Литопс (Lithops) → файл nt_lithops.png -----
+Photorealistic 3D render of a chess game piece. A realistic lithops plant, the whole plant growing upright from a small round clump of soil.
+Full body, strict side profile view facing LEFT, the whole subject visible with empty margin around it, centered, filling about 80% of the image height.
+Soft studio lighting from the upper left, a gentle rim light, realistic leaf, petal, stem and bark detail, rich natural colors, sharp focus.
+No ground, no pedestal, no cast shadow, no text, no logo, no frame, nothing else in the picture.
+The background is one perfectly flat solid color, pure magenta #FF00FF, filling the entire image, with no gradient and no vignette. Do not use that color anywhere on the subject.
+Square 1:1 image.
+
+----- Пешка · Толстянка (Jade plant) → файл nt_crassula.png -----
+Photorealistic 3D render of a chess game piece. A realistic jade plant plant, the whole plant growing upright from a small round clump of soil.
+Full body, strict side profile view facing LEFT, the whole subject visible with empty margin around it, centered, filling about 80% of the image height.
+Soft studio lighting from the upper left, a gentle rim light, realistic leaf, petal, stem and bark detail, rich natural colors, sharp focus.
+No ground, no pedestal, no cast shadow, no text, no logo, no frame, nothing else in the picture.
+The background is one perfectly flat solid color, pure magenta #FF00FF, filling the entire image, with no gradient and no vignette. Do not use that color anywhere on the subject.
+Square 1:1 image.

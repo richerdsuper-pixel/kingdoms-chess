@@ -1,0 +1,65 @@
+АРМИЯ: Культурные грибы (Farmed fungi) — царство «Грибы»
+
+1. Новый чат в Gemini, включите инструмент «Создать изображение».
+2. Скопируйте блок «ВСЕ СРАЗУ» целиком и отправьте.
+3. Если Gemini нарисовал не все фигуры — отправьте недостающие промпты по одному (они ниже).
+4. Пришлите картинки Claude в чат в порядке: король, ферзь, ладья, слон, конь, пешка, и напишите название армии.
+
+===== ВСЕ СРАЗУ (скопируйте от этой строки и до «конец») =====
+Create 6 separate images, one image per chess piece listed below, in this exact order. All images share the same rules: photorealistic 3D render, same style and lighting, strict side profile facing LEFT, the whole subject visible with margin, a perfectly flat solid background in the color stated (no gradient), no ground, no pedestal, no shadow, no text inside the image. Write the file name above each image.
+
+1. nf_shiitake.png: A realistic shiitake mushroom (a small natural cluster) growing from a small round clump of moss and soil, with a small golden royal crown with a red gem resting on top. Background: flat magenta #FF00FF.
+2. nf_maitake.png: A realistic maitake mushroom (a small natural cluster) growing from a small round clump of moss and soil, with a delicate small golden tiara resting on top. Background: flat magenta #FF00FF.
+3. nf_champignon.png: A realistic button mushroom mushroom (a small natural cluster) growing from a small round clump of moss and soil. Background: flat magenta #FF00FF.
+4. nf_oyster.png: A realistic oyster mushroom mushroom (a small natural cluster) growing from a small round clump of moss and soil. Background: flat magenta #FF00FF.
+5. nf_enoki.png: A realistic enoki mushroom (a small natural cluster) growing from a small round clump of moss and soil. Background: flat magenta #FF00FF.
+6. nf_truffle.png: A realistic truffle mushroom (a small natural cluster) growing from a small round clump of moss and soil. Background: flat magenta #FF00FF.
+===== конец =====
+
+----- Король · Шиитаке (Shiitake) → файл nf_shiitake.png -----
+Photorealistic 3D render of a chess game piece. A realistic shiitake mushroom (a small natural cluster) growing from a small round clump of moss and soil, with a small golden royal crown with a red gem resting on top.
+Full body, strict side profile view facing LEFT, the whole subject visible with empty margin around it, centered, filling about 80% of the image height.
+Soft studio lighting from the upper left, a gentle rim light, realistic cap, gill and stem detail, rich natural colors, sharp focus.
+No ground, no pedestal, no cast shadow, no text, no logo, no frame, nothing else in the picture.
+The background is one perfectly flat solid color, pure magenta #FF00FF, filling the entire image, with no gradient and no vignette. Do not use that color anywhere on the subject.
+Square 1:1 image.
+
+----- Ферзь · Мэйтаке (Maitake) → файл nf_maitake.png -----
+Photorealistic 3D render of a chess game piece. A realistic maitake mushroom (a small natural cluster) growing from a small round clump of moss and soil, with a delicate small golden tiara resting on top.
+Full body, strict side profile view facing LEFT, the whole subject visible with empty margin around it, centered, filling about 80% of the image height.
+Soft studio lighting from the upper left, a gentle rim light, realistic cap, gill and stem detail, rich natural colors, sharp focus.
+No ground, no pedestal, no cast shadow, no text, no logo, no frame, nothing else in the picture.
+The background is one perfectly flat solid color, pure magenta #FF00FF, filling the entire image, with no gradient and no vignette. Do not use that color anywhere on the subject.
+Square 1:1 image.
+
+----- Ладья · Шампиньон (Button mushroom) → файл nf_champignon.png -----
+Photorealistic 3D render of a chess game piece. A realistic button mushroom mushroom (a small natural cluster) growing from a small round clump of moss and soil.
+Full body, strict side profile view facing LEFT, the whole subject visible with empty margin around it, centered, filling about 80% of the image height.
+Soft studio lighting from the upper left, a gentle rim light, realistic cap, gill and stem detail, rich natural colors, sharp focus.
+No ground, no pedestal, no cast shadow, no text, no logo, no frame, nothing else in the picture.
+The background is one perfectly flat solid color, pure magenta #FF00FF, filling the entire image, with no gradient and no vignette. Do not use that color anywhere on the subject.
+Square 1:1 image.
+
+----- Слон · Вешенка (Oyster mushroom) → файл nf_oyster.png -----
+Photorealistic 3D render of a chess game piece. A realistic oyster mushroom mushroom (a small natural cluster) growing from a small round clump of moss and soil.
+Full body, strict side profile view facing LEFT, the whole subject visible with empty margin around it, centered, filling about 80% of the image height.
+Soft studio lighting from the upper left, a gentle rim light, realistic cap, gill and stem detail, rich natural colors, sharp focus.
+No ground, no pedestal, no cast shadow, no text, no logo, no frame, nothing else in the picture.
+The background is one perfectly flat solid color, pure magenta #FF00FF, filling the entire image, with no gradient and no vignette. Do not use that color anywhere on the subject.
+Square 1:1 image.
+
+----- Конь · Эноки (Enoki) → файл nf_enoki.png -----
+Photorealistic 3D render of a chess game piece. A realistic enoki mushroom (a small natural cluster) growing from a small round clump of moss and soil.
+Full body, strict side profile view facing LEFT, the whole subject visible with empty margin around it, centered, filling about 80% of the image height.
+Soft studio lighting from the upper left, a gentle rim light, realistic cap, gill and stem detail, rich natural colors, sharp focus.
+No ground, no pedestal, no cast shadow, no text, no logo, no frame, nothing else in the picture.
+The background is one perfectly flat solid color, pure magenta #FF00FF, filling the entire image, with no gradient and no vignette. Do not use that color anywhere on the subject.
+Square 1:1 image.
+
+----- Пешка · Трюфель (Truffle) → файл nf_truffle.png -----
+Photorealistic 3D render of a chess game piece. A realistic truffle mushroom (a small natural cluster) growing from a small round clump of moss and soil.
+Full body, strict side profile view facing LEFT, the whole subject visible with empty margin around it, centered, filling about 80% of the image height.
+Soft studio lighting from the upper left, a gentle rim light, realistic cap, gill and stem detail, rich natural colors, sharp focus.
+No ground, no pedestal, no cast shadow, no text, no logo, no frame, nothing else in the picture.
+The background is one perfectly flat solid color, pure magenta #FF00FF, filling the entire image, with no gradient and no vignette. Do not use that color anywhere on the subject.
+Square 1:1 image.

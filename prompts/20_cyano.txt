@@ -1,0 +1,65 @@
+АРМИЯ: Цианобактерии (Cyanobacteria) — царство «Бактерии»
+
+1. Новый чат в Gemini, включите инструмент «Создать изображение».
+2. Скопируйте блок «ВСЕ СРАЗУ» целиком и отправьте.
+3. Если Gemini нарисовал не все фигуры — отправьте недостающие промпты по одному (они ниже).
+4. Пришлите картинки Claude в чат в порядке: король, ферзь, ладья, слон, конь, пешка, и напишите название армии.
+
+===== ВСЕ СРАЗУ (скопируйте от этой строки и до «конец») =====
+Create 6 separate images, one image per chess piece listed below, in this exact order. All images share the same rules: photorealistic 3D render, same style and lighting, strict side profile facing LEFT, the whole subject visible with margin, a perfectly flat solid background in the color stated (no gradient), no ground, no pedestal, no shadow, no text inside the image. Write the file name above each image.
+
+1. nb_nostoc.png: A scientifically accurate Nostoc bacterium (cyanobacteria), shown as a large detailed museum model in its typical shape, as seen with an electron microscope, in natural-looking false colors, with a small golden royal crown with a red gem resting on top. Background: flat magenta #FF00FF.
+2. nb_spirulina.png: A scientifically accurate Spirulina bacterium (cyanobacteria), shown as a large detailed museum model in its typical shape, as seen with an electron microscope, in natural-looking false colors, with a delicate small golden tiara resting on top. Background: flat magenta #FF00FF.
+3. nb_anabaena.png: A scientifically accurate Anabaena bacterium (cyanobacteria), shown as a large detailed museum model in its typical shape, as seen with an electron microscope, in natural-looking false colors. Background: flat magenta #FF00FF.
+4. nb_oscillatoria.png: A scientifically accurate Oscillatoria bacterium (cyanobacteria), shown as a large detailed museum model in its typical shape, as seen with an electron microscope, in natural-looking false colors. Background: flat magenta #FF00FF.
+5. nb_prochloro.png: A scientifically accurate Prochlorococcus bacterium (cyanobacteria), shown as a large detailed museum model in its typical shape, as seen with an electron microscope, in natural-looking false colors. Background: flat magenta #FF00FF.
+6. nb_synecho.png: A scientifically accurate Synechococcus bacterium (cyanobacteria), shown as a large detailed museum model in its typical shape, as seen with an electron microscope, in natural-looking false colors. Background: flat magenta #FF00FF.
+===== конец =====
+
+----- Король · Носток (Nostoc) → файл nb_nostoc.png -----
+Photorealistic 3D render of a chess game piece. A scientifically accurate Nostoc bacterium (cyanobacteria), shown as a large detailed museum model in its typical shape, as seen with an electron microscope, in natural-looking false colors, with a small golden royal crown with a red gem resting on top.
+Full body, strict side profile view facing LEFT, the whole subject visible with empty margin around it, centered, filling about 80% of the image height.
+Soft studio lighting from the upper left, a gentle rim light, realistic cell wall and membrane detail, rich natural colors, sharp focus.
+No ground, no pedestal, no cast shadow, no text, no logo, no frame, nothing else in the picture.
+The background is one perfectly flat solid color, pure magenta #FF00FF, filling the entire image, with no gradient and no vignette. Do not use that color anywhere on the subject.
+Square 1:1 image.
+
+----- Ферзь · Спирулина (Spirulina) → файл nb_spirulina.png -----
+Photorealistic 3D render of a chess game piece. A scientifically accurate Spirulina bacterium (cyanobacteria), shown as a large detailed museum model in its typical shape, as seen with an electron microscope, in natural-looking false colors, with a delicate small golden tiara resting on top.
+Full body, strict side profile view facing LEFT, the whole subject visible with empty margin around it, centered, filling about 80% of the image height.
+Soft studio lighting from the upper left, a gentle rim light, realistic cell wall and membrane detail, rich natural colors, sharp focus.
+No ground, no pedestal, no cast shadow, no text, no logo, no frame, nothing else in the picture.
+The background is one perfectly flat solid color, pure magenta #FF00FF, filling the entire image, with no gradient and no vignette. Do not use that color anywhere on the subject.
+Square 1:1 image.
+
+----- Ладья · Анабена (Anabaena) → файл nb_anabaena.png -----
+Photorealistic 3D render of a chess game piece. A scientifically accurate Anabaena bacterium (cyanobacteria), shown as a large detailed museum model in its typical shape, as seen with an electron microscope, in natural-looking false colors.
+Full body, strict side profile view facing LEFT, the whole subject visible with empty margin around it, centered, filling about 80% of the image height.
+Soft studio lighting from the upper left, a gentle rim light, realistic cell wall and membrane detail, rich natural colors, sharp focus.
+No ground, no pedestal, no cast shadow, no text, no logo, no frame, nothing else in the picture.
+The background is one perfectly flat solid color, pure magenta #FF00FF, filling the entire image, with no gradient and no vignette. Do not use that color anywhere on the subject.
+Square 1:1 image.
+
+----- Слон · Осциллатория (Oscillatoria) → файл nb_oscillatoria.png -----
+Photorealistic 3D render of a chess game piece. A scientifically accurate Oscillatoria bacterium (cyanobacteria), shown as a large detailed museum model in its typical shape, as seen with an electron microscope, in natural-looking false colors.
+Full body, strict side profile view facing LEFT, the whole subject visible with empty margin around it, centered, filling about 80% of the image height.
+Soft studio lighting from the upper left, a gentle rim light, realistic cell wall and membrane detail, rich natural colors, sharp focus.
+No ground, no pedestal, no cast shadow, no text, no logo, no frame, nothing else in the picture.
+The background is one perfectly flat solid color, pure magenta #FF00FF, filling the entire image, with no gradient and no vignette. Do not use that color anywhere on the subject.
+Square 1:1 image.
+
+----- Конь · Прохлорококк (Prochlorococcus) → файл nb_prochloro.png -----
+Photorealistic 3D render of a chess game piece. A scientifically accurate Prochlorococcus bacterium (cyanobacteria), shown as a large detailed museum model in its typical shape, as seen with an electron microscope, in natural-looking false colors.
+Full body, strict side profile view facing LEFT, the whole subject visible with empty margin around it, centered, filling about 80% of the image height.
+Soft studio lighting from the upper left, a gentle rim light, realistic cell wall and membrane detail, rich natural colors, sharp focus.
+No ground, no pedestal, no cast shadow, no text, no logo, no frame, nothing else in the picture.
+The background is one perfectly flat solid color, pure magenta #FF00FF, filling the entire image, with no gradient and no vignette. Do not use that color anywhere on the subject.
+Square 1:1 image.
+
+----- Пешка · Синехококк (Synechococcus) → файл nb_synecho.png -----
+Photorealistic 3D render of a chess game piece. A scientifically accurate Synechococcus bacterium (cyanobacteria), shown as a large detailed museum model in its typical shape, as seen with an electron microscope, in natural-looking false colors.
+Full body, strict side profile view facing LEFT, the whole subject visible with empty margin around it, centered, filling about 80% of the image height.
+Soft studio lighting from the upper left, a gentle rim light, realistic cell wall and membrane detail, rich natural colors, sharp focus.
+No ground, no pedestal, no cast shadow, no text, no logo, no frame, nothing else in the picture.
+The background is one perfectly flat solid color, pure magenta #FF00FF, filling the entire image, with no gradient and no vignette. Do not use that color anywhere on the subject.
+Square 1:1 image.

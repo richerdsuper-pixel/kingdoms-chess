@@ -1,0 +1,65 @@
+АРМИЯ: Спирохеты (Spirochetes) — царство «Бактерии»
+
+1. Новый чат в Gemini, включите инструмент «Создать изображение».
+2. Скопируйте блок «ВСЕ СРАЗУ» целиком и отправьте.
+3. Если Gemini нарисовал не все фигуры — отправьте недостающие промпты по одному (они ниже).
+4. Пришлите картинки Claude в чат в порядке: король, ферзь, ладья, слон, конь, пешка, и напишите название армии.
+
+===== ВСЕ СРАЗУ (скопируйте от этой строки и до «конец») =====
+Create 6 separate images, one image per chess piece listed below, in this exact order. All images share the same rules: photorealistic 3D render, same style and lighting, strict side profile facing LEFT, the whole subject visible with margin, a perfectly flat solid background in the color stated (no gradient), no ground, no pedestal, no shadow, no text inside the image. Write the file name above each image.
+
+1. nb_borrelia.png: A scientifically accurate Borrelia bacterium (spirochetes), shown as a large detailed museum model in its typical shape, as seen with an electron microscope, in natural-looking false colors, with a small golden royal crown with a red gem resting on top. Background: flat green #00FF00.
+2. nb_lepto.png: A scientifically accurate Leptospira bacterium (spirochetes), shown as a large detailed museum model in its typical shape, as seen with an electron microscope, in natural-looking false colors, with a delicate small golden tiara resting on top. Background: flat green #00FF00.
+3. nb_trepo.png: A scientifically accurate Treponema bacterium (spirochetes), shown as a large detailed museum model in its typical shape, as seen with an electron microscope, in natural-looking false colors. Background: flat green #00FF00.
+4. nb_spirochaeta.png: A scientifically accurate Spirochaeta bacterium (spirochetes), shown as a large detailed museum model in its typical shape, as seen with an electron microscope, in natural-looking false colors. Background: flat green #00FF00.
+5. nb_cristispira.png: A scientifically accurate Cristispira bacterium (spirochetes), shown as a large detailed museum model in its typical shape, as seen with an electron microscope, in natural-looking false colors. Background: flat green #00FF00.
+6. nb_brachy.png: A scientifically accurate Brachyspira bacterium (spirochetes), shown as a large detailed museum model in its typical shape, as seen with an electron microscope, in natural-looking false colors. Background: flat green #00FF00.
+===== конец =====
+
+----- Король · Боррелия (Borrelia) → файл nb_borrelia.png -----
+Photorealistic 3D render of a chess game piece. A scientifically accurate Borrelia bacterium (spirochetes), shown as a large detailed museum model in its typical shape, as seen with an electron microscope, in natural-looking false colors, with a small golden royal crown with a red gem resting on top.
+Full body, strict side profile view facing LEFT, the whole subject visible with empty margin around it, centered, filling about 80% of the image height.
+Soft studio lighting from the upper left, a gentle rim light, realistic cell wall and membrane detail, rich natural colors, sharp focus.
+No ground, no pedestal, no cast shadow, no text, no logo, no frame, nothing else in the picture.
+The background is one perfectly flat solid color, pure chroma-key green #00FF00, filling the entire image, with no gradient and no vignette. Do not use that color anywhere on the subject.
+Square 1:1 image.
+
+----- Ферзь · Лептоспира (Leptospira) → файл nb_lepto.png -----
+Photorealistic 3D render of a chess game piece. A scientifically accurate Leptospira bacterium (spirochetes), shown as a large detailed museum model in its typical shape, as seen with an electron microscope, in natural-looking false colors, with a delicate small golden tiara resting on top.
+Full body, strict side profile view facing LEFT, the whole subject visible with empty margin around it, centered, filling about 80% of the image height.
+Soft studio lighting from the upper left, a gentle rim light, realistic cell wall and membrane detail, rich natural colors, sharp focus.
+No ground, no pedestal, no cast shadow, no text, no logo, no frame, nothing else in the picture.
+The background is one perfectly flat solid color, pure chroma-key green #00FF00, filling the entire image, with no gradient and no vignette. Do not use that color anywhere on the subject.
+Square 1:1 image.
+
+----- Ладья · Трепонема (Treponema) → файл nb_trepo.png -----
+Photorealistic 3D render of a chess game piece. A scientifically accurate Treponema bacterium (spirochetes), shown as a large detailed museum model in its typical shape, as seen with an electron microscope, in natural-looking false colors.
+Full body, strict side profile view facing LEFT, the whole subject visible with empty margin around it, centered, filling about 80% of the image height.
+Soft studio lighting from the upper left, a gentle rim light, realistic cell wall and membrane detail, rich natural colors, sharp focus.
+No ground, no pedestal, no cast shadow, no text, no logo, no frame, nothing else in the picture.
+The background is one perfectly flat solid color, pure chroma-key green #00FF00, filling the entire image, with no gradient and no vignette. Do not use that color anywhere on the subject.
+Square 1:1 image.
+
+----- Слон · Спирохета (Spirochaeta) → файл nb_spirochaeta.png -----
+Photorealistic 3D render of a chess game piece. A scientifically accurate Spirochaeta bacterium (spirochetes), shown as a large detailed museum model in its typical shape, as seen with an electron microscope, in natural-looking false colors.
+Full body, strict side profile view facing LEFT, the whole subject visible with empty margin around it, centered, filling about 80% of the image height.
+Soft studio lighting from the upper left, a gentle rim light, realistic cell wall and membrane detail, rich natural colors, sharp focus.
+No ground, no pedestal, no cast shadow, no text, no logo, no frame, nothing else in the picture.
+The background is one perfectly flat solid color, pure chroma-key green #00FF00, filling the entire image, with no gradient and no vignette. Do not use that color anywhere on the subject.
+Square 1:1 image.
+
+----- Конь · Кристиспира (Cristispira) → файл nb_cristispira.png -----
+Photorealistic 3D render of a chess game piece. A scientifically accurate Cristispira bacterium (spirochetes), shown as a large detailed museum model in its typical shape, as seen with an electron microscope, in natural-looking false colors.
+Full body, strict side profile view facing LEFT, the whole subject visible with empty margin around it, centered, filling about 80% of the image height.
+Soft studio lighting from the upper left, a gentle rim light, realistic cell wall and membrane detail, rich natural colors, sharp focus.
+No ground, no pedestal, no cast shadow, no text, no logo, no frame, nothing else in the picture.
+The background is one perfectly flat solid color, pure chroma-key green #00FF00, filling the entire image, with no gradient and no vignette. Do not use that color anywhere on the subject.
+Square 1:1 image.
+
+----- Пешка · Брахиспира (Brachyspira) → файл nb_brachy.png -----
+Photorealistic 3D render of a chess game piece. A scientifically accurate Brachyspira bacterium (spirochetes), shown as a large detailed museum model in its typical shape, as seen with an electron microscope, in natural-looking false colors.
+Full body, strict side profile view facing LEFT, the whole subject visible with empty margin around it, centered, filling about 80% of the image height.
+Soft studio lighting from the upper left, a gentle rim light, realistic cell wall and membrane detail, rich natural colors, sharp focus.
+No ground, no pedestal, no cast shadow, no text, no logo, no frame, nothing else in the picture.
+The background is one perfectly flat solid color, pure chroma-key green #00FF00, filling the entire image, with no gradient and no vignette. Do not use that color anywhere on the subject.
+Square 1:1 image.

@@ -1,0 +1,65 @@
+АРМИЯ: Ядовитые грибы (Poisonous fungi) — царство «Грибы»
+
+1. Новый чат в Gemini, включите инструмент «Создать изображение».
+2. Скопируйте блок «ВСЕ СРАЗУ» целиком и отправьте.
+3. Если Gemini нарисовал не все фигуры — отправьте недостающие промпты по одному (они ниже).
+4. Пришлите картинки Claude в чат в порядке: король, ферзь, ладья, слон, конь, пешка, и напишите название армии.
+
+===== ВСЕ СРАЗУ (скопируйте от этой строки и до «конец») =====
+Create 6 separate images, one image per chess piece listed below, in this exact order. All images share the same rules: photorealistic 3D render, same style and lighting, strict side profile facing LEFT, the whole subject visible with margin, a perfectly flat solid background in the color stated (no gradient), no ground, no pedestal, no shadow, no text inside the image. Write the file name above each image.
+
+1. nf_deathcap.png: A realistic death cap mushroom (a small natural cluster) growing from a small round clump of moss and soil, with a small golden royal crown with a red gem resting on top. Background: flat magenta #FF00FF.
+2. nf_panther.png: A realistic panther cap mushroom (a small natural cluster) growing from a small round clump of moss and soil, with a delicate small golden tiara resting on top. Background: flat magenta #FF00FF.
+3. nf_satan.png: A realistic satan's bolete mushroom (a small natural cluster) growing from a small round clump of moss and soil. Background: flat magenta #FF00FF.
+4. nf_falsechant.png: A realistic false chanterelle mushroom (a small natural cluster) growing from a small round clump of moss and soil. Background: flat magenta #FF00FF.
+5. nf_gyromitra.png: A realistic false morel mushroom (a small natural cluster) growing from a small round clump of moss and soil. Background: flat magenta #FF00FF.
+6. nf_falsehoney.png: A realistic sulphur tuft mushroom (a small natural cluster) growing from a small round clump of moss and soil. Background: flat magenta #FF00FF.
+===== конец =====
+
+----- Король · Бледная поганка (Death cap) → файл nf_deathcap.png -----
+Photorealistic 3D render of a chess game piece. A realistic death cap mushroom (a small natural cluster) growing from a small round clump of moss and soil, with a small golden royal crown with a red gem resting on top.
+Full body, strict side profile view facing LEFT, the whole subject visible with empty margin around it, centered, filling about 80% of the image height.
+Soft studio lighting from the upper left, a gentle rim light, realistic cap, gill and stem detail, rich natural colors, sharp focus.
+No ground, no pedestal, no cast shadow, no text, no logo, no frame, nothing else in the picture.
+The background is one perfectly flat solid color, pure magenta #FF00FF, filling the entire image, with no gradient and no vignette. Do not use that color anywhere on the subject.
+Square 1:1 image.
+
+----- Ферзь · Пантерный мухомор (Panther cap) → файл nf_panther.png -----
+Photorealistic 3D render of a chess game piece. A realistic panther cap mushroom (a small natural cluster) growing from a small round clump of moss and soil, with a delicate small golden tiara resting on top.
+Full body, strict side profile view facing LEFT, the whole subject visible with empty margin around it, centered, filling about 80% of the image height.
+Soft studio lighting from the upper left, a gentle rim light, realistic cap, gill and stem detail, rich natural colors, sharp focus.
+No ground, no pedestal, no cast shadow, no text, no logo, no frame, nothing else in the picture.
+The background is one perfectly flat solid color, pure magenta #FF00FF, filling the entire image, with no gradient and no vignette. Do not use that color anywhere on the subject.
+Square 1:1 image.
+
+----- Ладья · Сатанинский гриб (Satan's bolete) → файл nf_satan.png -----
+Photorealistic 3D render of a chess game piece. A realistic satan's bolete mushroom (a small natural cluster) growing from a small round clump of moss and soil.
+Full body, strict side profile view facing LEFT, the whole subject visible with empty margin around it, centered, filling about 80% of the image height.
+Soft studio lighting from the upper left, a gentle rim light, realistic cap, gill and stem detail, rich natural colors, sharp focus.
+No ground, no pedestal, no cast shadow, no text, no logo, no frame, nothing else in the picture.
+The background is one perfectly flat solid color, pure magenta #FF00FF, filling the entire image, with no gradient and no vignette. Do not use that color anywhere on the subject.
+Square 1:1 image.
+
+----- Слон · Ложная лисичка (False chanterelle) → файл nf_falsechant.png -----
+Photorealistic 3D render of a chess game piece. A realistic false chanterelle mushroom (a small natural cluster) growing from a small round clump of moss and soil.
+Full body, strict side profile view facing LEFT, the whole subject visible with empty margin around it, centered, filling about 80% of the image height.
+Soft studio lighting from the upper left, a gentle rim light, realistic cap, gill and stem detail, rich natural colors, sharp focus.
+No ground, no pedestal, no cast shadow, no text, no logo, no frame, nothing else in the picture.
+The background is one perfectly flat solid color, pure magenta #FF00FF, filling the entire image, with no gradient and no vignette. Do not use that color anywhere on the subject.
+Square 1:1 image.
+
+----- Конь · Строчок (False morel) → файл nf_gyromitra.png -----
+Photorealistic 3D render of a chess game piece. A realistic false morel mushroom (a small natural cluster) growing from a small round clump of moss and soil.
+Full body, strict side profile view facing LEFT, the whole subject visible with empty margin around it, centered, filling about 80% of the image height.
+Soft studio lighting from the upper left, a gentle rim light, realistic cap, gill and stem detail, rich natural colors, sharp focus.
+No ground, no pedestal, no cast shadow, no text, no logo, no frame, nothing else in the picture.
+The background is one perfectly flat solid color, pure magenta #FF00FF, filling the entire image, with no gradient and no vignette. Do not use that color anywhere on the subject.
+Square 1:1 image.
+
+----- Пешка · Ложный опёнок (Sulphur tuft) → файл nf_falsehoney.png -----
+Photorealistic 3D render of a chess game piece. A realistic sulphur tuft mushroom (a small natural cluster) growing from a small round clump of moss and soil.
+Full body, strict side profile view facing LEFT, the whole subject visible with empty margin around it, centered, filling about 80% of the image height.
+Soft studio lighting from the upper left, a gentle rim light, realistic cap, gill and stem detail, rich natural colors, sharp focus.
+No ground, no pedestal, no cast shadow, no text, no logo, no frame, nothing else in the picture.
+The background is one perfectly flat solid color, pure magenta #FF00FF, filling the entire image, with no gradient and no vignette. Do not use that color anywhere on the subject.
+Square 1:1 image.

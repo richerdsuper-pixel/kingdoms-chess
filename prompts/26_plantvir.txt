@@ -1,0 +1,65 @@
+АРМИЯ: Вирусы растений (Plant viruses) — царство «Вирусы»
+
+1. Новый чат в Gemini, включите инструмент «Создать изображение».
+2. Скопируйте блок «ВСЕ СРАЗУ» целиком и отправьте.
+3. Если Gemini нарисовал не все фигуры — отправьте недостающие промпты по одному (они ниже).
+4. Пришлите картинки Claude в чат в порядке: король, ферзь, ладья, слон, конь, пешка, и напишите название армии.
+
+===== ВСЕ СРАЗУ (скопируйте от этой строки и до «конец») =====
+Create 6 separate images, one image per chess piece listed below, in this exact order. All images share the same rules: photorealistic 3D render, same style and lighting, strict side profile facing LEFT, the whole subject visible with margin, a perfectly flat solid background in the color stated (no gradient), no ground, no pedestal, no shadow, no text inside the image. Write the file name above each image.
+
+1. nv_cmv.png: A scientifically accurate Cucumber mosaic virus virus particle (plant viruses), shown as a large detailed museum model standing upright, in natural-looking false colors, with a small golden royal crown with a red gem resting on top. Background: flat green #00FF00.
+2. nv_tulip.png: A scientifically accurate Tulip breaking virus virus particle (plant viruses), shown as a large detailed museum model standing upright, in natural-looking false colors, with a delicate small golden tiara resting on top. Background: flat green #00FF00.
+3. nv_pvx.png: A scientifically accurate Potato virus X virus particle (plant viruses), shown as a large detailed museum model standing upright, in natural-looking false colors. Background: flat green #00FF00.
+4. nv_bydv.png: A scientifically accurate Barley yellow dwarf virus virus particle (plant viruses), shown as a large detailed museum model standing upright, in natural-looking false colors. Background: flat green #00FF00.
+5. nv_tbsv.png: A scientifically accurate Tomato bushy stunt virus virus particle (plant viruses), shown as a large detailed museum model standing upright, in natural-looking false colors. Background: flat green #00FF00.
+6. nv_viroid.png: A scientifically accurate Viroid virus particle (plant viruses), shown as a large detailed museum model standing upright, in natural-looking false colors. Background: flat green #00FF00.
+===== конец =====
+
+----- Король · Вирус мозаики огурца (Cucumber mosaic virus) → файл nv_cmv.png -----
+Photorealistic 3D render of a chess game piece. A scientifically accurate Cucumber mosaic virus virus particle (plant viruses), shown as a large detailed museum model standing upright, in natural-looking false colors, with a small golden royal crown with a red gem resting on top.
+Full body, strict side profile view facing LEFT, the whole subject visible with empty margin around it, centered, filling about 80% of the image height.
+Soft studio lighting from the upper left, a gentle rim light, realistic protein capsid and surface detail, rich natural colors, sharp focus.
+No ground, no pedestal, no cast shadow, no text, no logo, no frame, nothing else in the picture.
+The background is one perfectly flat solid color, pure chroma-key green #00FF00, filling the entire image, with no gradient and no vignette. Do not use that color anywhere on the subject.
+Square 1:1 image.
+
+----- Ферзь · Вирус пёстрых тюльпанов (Tulip breaking virus) → файл nv_tulip.png -----
+Photorealistic 3D render of a chess game piece. A scientifically accurate Tulip breaking virus virus particle (plant viruses), shown as a large detailed museum model standing upright, in natural-looking false colors, with a delicate small golden tiara resting on top.
+Full body, strict side profile view facing LEFT, the whole subject visible with empty margin around it, centered, filling about 80% of the image height.
+Soft studio lighting from the upper left, a gentle rim light, realistic protein capsid and surface detail, rich natural colors, sharp focus.
+No ground, no pedestal, no cast shadow, no text, no logo, no frame, nothing else in the picture.
+The background is one perfectly flat solid color, pure chroma-key green #00FF00, filling the entire image, with no gradient and no vignette. Do not use that color anywhere on the subject.
+Square 1:1 image.
+
+----- Ладья · Вирус X картофеля (Potato virus X) → файл nv_pvx.png -----
+Photorealistic 3D render of a chess game piece. A scientifically accurate Potato virus X virus particle (plant viruses), shown as a large detailed museum model standing upright, in natural-looking false colors.
+Full body, strict side profile view facing LEFT, the whole subject visible with empty margin around it, centered, filling about 80% of the image height.
+Soft studio lighting from the upper left, a gentle rim light, realistic protein capsid and surface detail, rich natural colors, sharp focus.
+No ground, no pedestal, no cast shadow, no text, no logo, no frame, nothing else in the picture.
+The background is one perfectly flat solid color, pure chroma-key green #00FF00, filling the entire image, with no gradient and no vignette. Do not use that color anywhere on the subject.
+Square 1:1 image.
+
+----- Слон · Вирус жёлтой карликовости (Barley yellow dwarf virus) → файл nv_bydv.png -----
+Photorealistic 3D render of a chess game piece. A scientifically accurate Barley yellow dwarf virus virus particle (plant viruses), shown as a large detailed museum model standing upright, in natural-looking false colors.
+Full body, strict side profile view facing LEFT, the whole subject visible with empty margin around it, centered, filling about 80% of the image height.
+Soft studio lighting from the upper left, a gentle rim light, realistic protein capsid and surface detail, rich natural colors, sharp focus.
+No ground, no pedestal, no cast shadow, no text, no logo, no frame, nothing else in the picture.
+The background is one perfectly flat solid color, pure chroma-key green #00FF00, filling the entire image, with no gradient and no vignette. Do not use that color anywhere on the subject.
+Square 1:1 image.
+
+----- Конь · Вирус кустистости томатов (Tomato bushy stunt virus) → файл nv_tbsv.png -----
+Photorealistic 3D render of a chess game piece. A scientifically accurate Tomato bushy stunt virus virus particle (plant viruses), shown as a large detailed museum model standing upright, in natural-looking false colors.
+Full body, strict side profile view facing LEFT, the whole subject visible with empty margin around it, centered, filling about 80% of the image height.
+Soft studio lighting from the upper left, a gentle rim light, realistic protein capsid and surface detail, rich natural colors, sharp focus.
+No ground, no pedestal, no cast shadow, no text, no logo, no frame, nothing else in the picture.
+The background is one perfectly flat solid color, pure chroma-key green #00FF00, filling the entire image, with no gradient and no vignette. Do not use that color anywhere on the subject.
+Square 1:1 image.
+
+----- Пешка · Вироид (Viroid) → файл nv_viroid.png -----
+Photorealistic 3D render of a chess game piece. A scientifically accurate Viroid virus particle (plant viruses), shown as a large detailed museum model standing upright, in natural-looking false colors.
+Full body, strict side profile view facing LEFT, the whole subject visible with empty margin around it, centered, filling about 80% of the image height.
+Soft studio lighting from the upper left, a gentle rim light, realistic protein capsid and surface detail, rich natural colors, sharp focus.
+No ground, no pedestal, no cast shadow, no text, no logo, no frame, nothing else in the picture.
+The background is one perfectly flat solid color, pure chroma-key green #00FF00, filling the entire image, with no gradient and no vignette. Do not use that color anywhere on the subject.
+Square 1:1 image.

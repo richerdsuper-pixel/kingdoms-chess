@@ -1,0 +1,65 @@
+АРМИЯ: Древесные грибы (Tree fungi) — царство «Грибы»
+
+1. Новый чат в Gemini, включите инструмент «Создать изображение».
+2. Скопируйте блок «ВСЕ СРАЗУ» целиком и отправьте.
+3. Если Gemini нарисовал не все фигуры — отправьте недостающие промпты по одному (они ниже).
+4. Пришлите картинки Claude в чат в порядке: король, ферзь, ладья, слон, конь, пешка, и напишите название армии.
+
+===== ВСЕ СРАЗУ (скопируйте от этой строки и до «конец») =====
+Create 6 separate images, one image per chess piece listed below, in this exact order. All images share the same rules: photorealistic 3D render, same style and lighting, strict side profile facing LEFT, the whole subject visible with margin, a perfectly flat solid background in the color stated (no gradient), no ground, no pedestal, no shadow, no text inside the image. Write the file name above each image.
+
+1. nf_reishi.png: A realistic reishi mushroom (a small natural cluster) growing from a small round clump of moss and soil, with a small golden royal crown with a red gem resting on top. Background: flat magenta #FF00FF.
+2. nf_chaga.png: A realistic chaga mushroom (a small natural cluster) growing from a small round clump of moss and soil, with a delicate small golden tiara resting on top. Background: flat magenta #FF00FF.
+3. nf_sulphur.png: A realistic chicken of the woods mushroom (a small natural cluster) growing from a small round clump of moss and soil. Background: flat magenta #FF00FF.
+4. nf_woodear.png: A realistic wood ear mushroom (a small natural cluster) growing from a small round clump of moss and soil. Background: flat magenta #FF00FF.
+5. nf_cordyceps.png: A realistic cordyceps mushroom (a small natural cluster) growing from a small round clump of moss and soil. Background: flat magenta #FF00FF.
+6. nf_splitgill.png: A realistic split gill mushroom (a small natural cluster) growing from a small round clump of moss and soil. Background: flat magenta #FF00FF.
+===== конец =====
+
+----- Король · Рейши (Reishi) → файл nf_reishi.png -----
+Photorealistic 3D render of a chess game piece. A realistic reishi mushroom (a small natural cluster) growing from a small round clump of moss and soil, with a small golden royal crown with a red gem resting on top.
+Full body, strict side profile view facing LEFT, the whole subject visible with empty margin around it, centered, filling about 80% of the image height.
+Soft studio lighting from the upper left, a gentle rim light, realistic cap, gill and stem detail, rich natural colors, sharp focus.
+No ground, no pedestal, no cast shadow, no text, no logo, no frame, nothing else in the picture.
+The background is one perfectly flat solid color, pure magenta #FF00FF, filling the entire image, with no gradient and no vignette. Do not use that color anywhere on the subject.
+Square 1:1 image.
+
+----- Ферзь · Чага (Chaga) → файл nf_chaga.png -----
+Photorealistic 3D render of a chess game piece. A realistic chaga mushroom (a small natural cluster) growing from a small round clump of moss and soil, with a delicate small golden tiara resting on top.
+Full body, strict side profile view facing LEFT, the whole subject visible with empty margin around it, centered, filling about 80% of the image height.
+Soft studio lighting from the upper left, a gentle rim light, realistic cap, gill and stem detail, rich natural colors, sharp focus.
+No ground, no pedestal, no cast shadow, no text, no logo, no frame, nothing else in the picture.
+The background is one perfectly flat solid color, pure magenta #FF00FF, filling the entire image, with no gradient and no vignette. Do not use that color anywhere on the subject.
+Square 1:1 image.
+
+----- Ладья · Серно-жёлтый трутовик (Chicken of the woods) → файл nf_sulphur.png -----
+Photorealistic 3D render of a chess game piece. A realistic chicken of the woods mushroom (a small natural cluster) growing from a small round clump of moss and soil.
+Full body, strict side profile view facing LEFT, the whole subject visible with empty margin around it, centered, filling about 80% of the image height.
+Soft studio lighting from the upper left, a gentle rim light, realistic cap, gill and stem detail, rich natural colors, sharp focus.
+No ground, no pedestal, no cast shadow, no text, no logo, no frame, nothing else in the picture.
+The background is one perfectly flat solid color, pure magenta #FF00FF, filling the entire image, with no gradient and no vignette. Do not use that color anywhere on the subject.
+Square 1:1 image.
+
+----- Слон · Иудино ухо (Wood ear) → файл nf_woodear.png -----
+Photorealistic 3D render of a chess game piece. A realistic wood ear mushroom (a small natural cluster) growing from a small round clump of moss and soil.
+Full body, strict side profile view facing LEFT, the whole subject visible with empty margin around it, centered, filling about 80% of the image height.
+Soft studio lighting from the upper left, a gentle rim light, realistic cap, gill and stem detail, rich natural colors, sharp focus.
+No ground, no pedestal, no cast shadow, no text, no logo, no frame, nothing else in the picture.
+The background is one perfectly flat solid color, pure magenta #FF00FF, filling the entire image, with no gradient and no vignette. Do not use that color anywhere on the subject.
+Square 1:1 image.
+
+----- Конь · Кордицепс (Cordyceps) → файл nf_cordyceps.png -----
+Photorealistic 3D render of a chess game piece. A realistic cordyceps mushroom (a small natural cluster) growing from a small round clump of moss and soil.
+Full body, strict side profile view facing LEFT, the whole subject visible with empty margin around it, centered, filling about 80% of the image height.
+Soft studio lighting from the upper left, a gentle rim light, realistic cap, gill and stem detail, rich natural colors, sharp focus.
+No ground, no pedestal, no cast shadow, no text, no logo, no frame, nothing else in the picture.
+The background is one perfectly flat solid color, pure magenta #FF00FF, filling the entire image, with no gradient and no vignette. Do not use that color anywhere on the subject.
+Square 1:1 image.
+
+----- Пешка · Щелелистник (Split gill) → файл nf_splitgill.png -----
+Photorealistic 3D render of a chess game piece. A realistic split gill mushroom (a small natural cluster) growing from a small round clump of moss and soil.
+Full body, strict side profile view facing LEFT, the whole subject visible with empty margin around it, centered, filling about 80% of the image height.
+Soft studio lighting from the upper left, a gentle rim light, realistic cap, gill and stem detail, rich natural colors, sharp focus.
+No ground, no pedestal, no cast shadow, no text, no logo, no frame, nothing else in the picture.
+The background is one perfectly flat solid color, pure magenta #FF00FF, filling the entire image, with no gradient and no vignette. Do not use that color anywhere on the subject.
+Square 1:1 image.

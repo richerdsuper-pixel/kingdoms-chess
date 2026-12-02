@@ -1,0 +1,65 @@
+АРМИЯ: Деревья (Trees) — царство «Растения»
+
+1. Новый чат в Gemini, включите инструмент «Создать изображение».
+2. Скопируйте блок «ВСЕ СРАЗУ» целиком и отправьте.
+3. Если Gemini нарисовал не все фигуры — отправьте недостающие промпты по одному (они ниже).
+4. Пришлите картинки Claude в чат в порядке: король, ферзь, ладья, слон, конь, пешка, и напишите название армии.
+
+===== ВСЕ СРАЗУ (скопируйте от этой строки и до «конец») =====
+Create 6 separate images, one image per chess piece listed below, in this exact order. All images share the same rules: photorealistic 3D render, same style and lighting, strict side profile facing LEFT, the whole subject visible with margin, a perfectly flat solid background in the color stated (no gradient), no ground, no pedestal, no shadow, no text inside the image. Write the file name above each image.
+
+1. ol_oak.png: A realistic oak plant, the whole plant growing upright from a small round clump of soil, with a small golden royal crown with a red gem resting on top. Background: flat magenta #FF00FF.
+2. ol_sequoia.png: A realistic sequoia plant, the whole plant growing upright from a small round clump of soil, with a delicate small golden tiara resting on top. Background: flat magenta #FF00FF.
+3. ol_baobab.png: A realistic baobab plant, the whole plant growing upright from a small round clump of soil. Background: flat magenta #FF00FF.
+4. ol_spruce.png: A realistic spruce plant, the whole plant growing upright from a small round clump of soil. Background: flat magenta #FF00FF.
+5. ol_maple.png: A realistic maple plant, the whole plant growing upright from a small round clump of soil. Background: flat magenta #FF00FF.
+6. ol_sprout.png: A realistic sprout plant, the whole plant growing upright from a small round clump of soil. Background: flat magenta #FF00FF.
+===== конец =====
+
+----- Король · Дуб (Oak) → файл ol_oak.png -----
+Photorealistic 3D render of a chess game piece. A realistic oak plant, the whole plant growing upright from a small round clump of soil, with a small golden royal crown with a red gem resting on top.
+Full body, strict side profile view facing LEFT, the whole subject visible with empty margin around it, centered, filling about 80% of the image height.
+Soft studio lighting from the upper left, a gentle rim light, realistic leaf, petal, stem and bark detail, rich natural colors, sharp focus.
+No ground, no pedestal, no cast shadow, no text, no logo, no frame, nothing else in the picture.
+The background is one perfectly flat solid color, pure magenta #FF00FF, filling the entire image, with no gradient and no vignette. Do not use that color anywhere on the subject.
+Square 1:1 image.
+
+----- Ферзь · Секвойя (Sequoia) → файл ol_sequoia.png -----
+Photorealistic 3D render of a chess game piece. A realistic sequoia plant, the whole plant growing upright from a small round clump of soil, with a delicate small golden tiara resting on top.
+Full body, strict side profile view facing LEFT, the whole subject visible with empty margin around it, centered, filling about 80% of the image height.
+Soft studio lighting from the upper left, a gentle rim light, realistic leaf, petal, stem and bark detail, rich natural colors, sharp focus.
+No ground, no pedestal, no cast shadow, no text, no logo, no frame, nothing else in the picture.
+The background is one perfectly flat solid color, pure magenta #FF00FF, filling the entire image, with no gradient and no vignette. Do not use that color anywhere on the subject.
+Square 1:1 image.
+
+----- Ладья · Баобаб (Baobab) → файл ol_baobab.png -----
+Photorealistic 3D render of a chess game piece. A realistic baobab plant, the whole plant growing upright from a small round clump of soil.
+Full body, strict side profile view facing LEFT, the whole subject visible with empty margin around it, centered, filling about 80% of the image height.
+Soft studio lighting from the upper left, a gentle rim light, realistic leaf, petal, stem and bark detail, rich natural colors, sharp focus.
+No ground, no pedestal, no cast shadow, no text, no logo, no frame, nothing else in the picture.
+The background is one perfectly flat solid color, pure magenta #FF00FF, filling the entire image, with no gradient and no vignette. Do not use that color anywhere on the subject.
+Square 1:1 image.
+
+----- Слон · Ель (Spruce) → файл ol_spruce.png -----
+Photorealistic 3D render of a chess game piece. A realistic spruce plant, the whole plant growing upright from a small round clump of soil.
+Full body, strict side profile view facing LEFT, the whole subject visible with empty margin around it, centered, filling about 80% of the image height.
+Soft studio lighting from the upper left, a gentle rim light, realistic leaf, petal, stem and bark detail, rich natural colors, sharp focus.
+No ground, no pedestal, no cast shadow, no text, no logo, no frame, nothing else in the picture.
+The background is one perfectly flat solid color, pure magenta #FF00FF, filling the entire image, with no gradient and no vignette. Do not use that color anywhere on the subject.
+Square 1:1 image.
+
+----- Конь · Клён (Maple) → файл ol_maple.png -----
+Photorealistic 3D render of a chess game piece. A realistic maple plant, the whole plant growing upright from a small round clump of soil.
+Full body, strict side profile view facing LEFT, the whole subject visible with empty margin around it, centered, filling about 80% of the image height.
+Soft studio lighting from the upper left, a gentle rim light, realistic leaf, petal, stem and bark detail, rich natural colors, sharp focus.
+No ground, no pedestal, no cast shadow, no text, no logo, no frame, nothing else in the picture.
+The background is one perfectly flat solid color, pure magenta #FF00FF, filling the entire image, with no gradient and no vignette. Do not use that color anywhere on the subject.
+Square 1:1 image.
+
+----- Пешка · Росток (Sprout) → файл ol_sprout.png -----
+Photorealistic 3D render of a chess game piece. A realistic sprout plant, the whole plant growing upright from a small round clump of soil.
+Full body, strict side profile view facing LEFT, the whole subject visible with empty margin around it, centered, filling about 80% of the image height.
+Soft studio lighting from the upper left, a gentle rim light, realistic leaf, petal, stem and bark detail, rich natural colors, sharp focus.
+No ground, no pedestal, no cast shadow, no text, no logo, no frame, nothing else in the picture.
+The background is one perfectly flat solid color, pure magenta #FF00FF, filling the entire image, with no gradient and no vignette. Do not use that color anywhere on the subject.
+Square 1:1 image.
