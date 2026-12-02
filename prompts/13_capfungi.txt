@@ -1,10 +1,24 @@
 АРМИЯ: Шляпочные грибы (Cap mushrooms) — царство «Грибы»
 
-1. Новый чат в Gemini, включите инструмент «Создать изображение».
-2. Скопируйте блок «ВСЕ СРАЗУ» целиком и отправьте.
-3. Если Gemini нарисовал не все фигуры — отправьте недостающие промпты по одному (они ниже).
-4. Пришлите картинки Claude в чат в порядке: король, ферзь, ладья, слон, конь, пешка, и напишите название армии.
+САМЫЙ БЫСТРЫЙ СПОСОБ — вся армия одной картинкой:
+1. Новый чат в Gemini, инструмент «Создать изображение».
+2. Скопируйте блок «ОДНОЙ КАРТИНКОЙ» целиком и отправьте.
+3. Проверьте: 6 фигур (у армий из 5 — одна клетка пустая), не налезают друг на друга, нет надписей, у короля корона, у ферзя диадема.
+4. Пришлите эту одну картинку Claude в чат — он сам разрежет её на фигуры.
+Если какая-то фигура вышла плохо — дорисуйте её отдельно промптом по одному (внизу файла).
 
+===== ОДНОЙ КАРТИНКОЙ (скопируйте от этой строки и до «конец») =====
+ONE single wide 3:2 image containing ALL the chess pieces of one army, arranged in an invisible grid of 3 columns and 2 rows (6 equal cells, no visible grid lines). Exactly one piece per cell, in the order below. Every piece is a photorealistic 3D render in the same style, scale and lighting: strict side profile facing LEFT, the whole piece visible and centered in its cell, filling about 70% of the cell height, with wide empty space between pieces - nothing touches or crosses a cell border, nothing overlaps. Soft studio light from the upper left, rich natural colors, sharp detail. The whole background is one perfectly flat solid color, pure magenta #FF00FF, no gradient, no vignette, no floor, no shadows. Never use that color on the pieces. Crowns and tiaras are thick, solid, polished yellow gold (not thin wire filigree). No text, no labels, no numbers, no logo anywhere in the image.
+
+top-left cell (Король): A realistic porcini mushroom (a small natural cluster) growing from a small round clump of moss and soil, with a small golden royal crown with a red gem resting on top.
+top-middle cell (Ферзь): A realistic fly agaric mushroom (a small natural cluster) growing from a small round clump of moss and soil, with a small solid gold tiara resting on top.
+top-right cell (Ладья): A realistic birch bolete mushroom (a small natural cluster) growing from a small round clump of moss and soil.
+bottom-left cell (Слон): A realistic chanterelle mushroom (a small natural cluster) growing from a small round clump of moss and soil.
+bottom-middle cell (Конь): A realistic saffron milk cap mushroom (a small natural cluster) growing from a small round clump of moss and soil.
+bottom-right cell (Пешка): A realistic honey fungus mushroom (a small natural cluster) growing from a small round clump of moss and soil.
+===== конец =====
+
+(Запасной вариант — 6 отдельных картинок за один запрос:)
 ===== ВСЕ СРАЗУ (скопируйте от этой строки и до «конец») =====
 Create 6 separate images, one image per chess piece listed below, in this exact order. All images share the same rules: photorealistic 3D render, same style and lighting, strict side profile facing LEFT, the whole subject visible with margin, a perfectly flat solid background in the color stated (no gradient), no ground, no pedestal, no shadow, no text inside the image. Write the file name above each image.
 
